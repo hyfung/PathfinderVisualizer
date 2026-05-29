@@ -1,0 +1,5 @@
+services:
+  pathfinding:
+    build: .
+    ports:
+      - "3030:80"

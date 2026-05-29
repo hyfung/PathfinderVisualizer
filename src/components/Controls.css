@@ -1,0 +1,143 @@
+.controls-panel {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 720px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.controls-row-actions {
+  justify-content: center;
+  gap: 10px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.control-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.mode-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.mode-btn {
+  padding: 6px 12px;
+  background: #f1f5f9;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.mode-btn:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+
+.mode-btn.active {
+  background: #3b82f6;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.algo-select {
+  padding: 6px 10px;
+  background: #f9fafb;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  outline: none;
+  min-width: 200px;
+}
+
+.algo-select:focus {
+  border-color: #3b82f6;
+}
+
+.size-select {
+  min-width: 90px;
+}
+
+.speed-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.speed-slider {
+  width: 130px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.speed-label-sm {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.speed-value {
+  font-size: 12px;
+  color: #64748b;
+  min-width: 42px;
+  text-align: right;
+}
+
+.action-btn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.12s, transform 0.1s;
+  color: #ffffff;
+}
+
+.action-btn:hover:not(:disabled) {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.action-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.action-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.btn-randomize { background: #3b82f6; }
+.btn-clear     { background: #ef4444; }
+.btn-play      { background: #16a34a; min-width: 80px; }
+.btn-play.running { background: #d97706; }
+.btn-reset     { background: #64748b; }
+.btn-prev,
+.btn-next      { background: #6366f1; min-width: 60px; }

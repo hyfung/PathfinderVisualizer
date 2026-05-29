@@ -1,0 +1,32 @@
+.infobar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 720px;
+  min-height: 42px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.status-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.status-idle    { color: #94a3b8; }
+.status-searching { color: #d97706; }
+.status-found   { color: #7c3aed; }
+.status-notfound { color: #ef4444; }
+.status-error   { color: #dc2626; font-weight: 700; }
+
+.step-counter {
+  font-size: 13px;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 3px 10px;
+  border-radius: 12px;
+}

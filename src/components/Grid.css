@@ -1,0 +1,83 @@
+.grid-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  user-select: none;
+}
+
+.grid {
+  display: inline-flex;
+  flex-direction: column;
+  border: 2px solid #94a3b8;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.grid-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.cell {
+  box-sizing: border-box;
+  border: 1px solid #e2e8f0;
+  transition: background-color 0.08s ease;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell-cost {
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.cell-start > .cell-cost,
+.cell-end > .cell-cost,
+.cell-path > .cell-cost,
+.cell-frontier > .cell-cost,
+.cell-visiting > .cell-cost {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.cell-empty {
+  background-color: #f1f5f9;
+}
+
+.cell-empty:hover {
+  background-color: #e2e8f0;
+}
+
+.cell-obstacle {
+  background-color: #334155;
+}
+
+.cell-start {
+  background-color: #16a34a;
+}
+
+.cell-end {
+  background-color: #dc2626;
+}
+
+.cell-visiting {
+  background-color: #f59e0b;
+}
+
+.cell-visited {
+  background-color: #93c5fd;
+}
+
+.cell-frontier {
+  background-color: #fb923c;
+}
+
+.cell-path {
+  background-color: #7c3aed;
+}
